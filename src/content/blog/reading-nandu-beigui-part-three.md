@@ -20,4 +20,5 @@ draft: false
 很是惋惜那二三十年。否则，不敢想象中华民族要强大到什么地步。
 
 读书过程中，一直在用ChatGPT陪读，今天对了最后2句话。
-![](https://img.bins.blog/2026/12/uploads/image---760ec38b.png)
+
+![与 ChatGPT 的《南渡北归》读后对话截图](https://img.bins.blog/2026/12/uploads/image---760ec38b.png)
